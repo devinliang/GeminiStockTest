@@ -1,0 +1,5 @@
+{
+  "name": "Taiwan Stock Top 10 Dashboard",
+  "description": "A real-time dashboard displaying the top 10 most active stocks in the Taiwan Stock Market (TWSE/TPEx) using Gemini Search Grounding.",
+  "requestFramePermissions": []
+}
